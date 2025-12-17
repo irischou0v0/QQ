@@ -1,9 +1,9 @@
-# QQ (Swift 3.x 示例)
+# QQ (Swift 4 示例)
 
-一个使用 Swift 3.x 和 Xcode 8+ 的简易 QQ 风格 Demo，包含登录、注册和好友列表。
+一个使用 Swift 4.x 和 Xcode 14+ 的简易 QQ 风格 Demo，包含登录、注册和好友列表。
 
 ## 运行环境
-- Xcode 8 或更高（支持 Swift 3.0）
+- Xcode 14.1 或更高（Swift 4.2 模式）
 - iOS 10+ 模拟器或真机
 
 ## 如何运行
